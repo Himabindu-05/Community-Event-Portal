@@ -1,0 +1,20 @@
+import java.lang.reflect.Method;
+
+public class ReflectionDemo {
+    public void hello() {
+        System.out.println("Hello Reflection");
+    }
+
+    public static void main(String[] args) throws Exception {
+        Class<?> cls = Class.forName("ReflectionDemo");
+
+        Object obj = cls.getDeclaredConstructor().newInstance();
+
+        for (Method m : cls.getDeclaredMethods()) {
+            System.out.println(m.getName());
+        }
+
+        Method method = cls.getMethod("hello");
+        method.invoke(obj);
+    }
+}

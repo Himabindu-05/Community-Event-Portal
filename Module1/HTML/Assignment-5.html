@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Registration</title>
+</head>
+<body>
+
+<h2>Event Registration Form</h2>
+
+<form onsubmit="confirmation.value='Registration Submitted Successfully'">
+
+    <input type="text" placeholder="Enter Name" required autofocus>
+    <br><br>
+
+    <input type="email" placeholder="Enter Email" required>
+    <br><br>
+
+    <input type="date" required>
+    <br><br>
+
+    <select required>
+        <option>Choose Event</option>
+        <option>Sports Day</option>
+        <option>Music Fest</option>
+        <option>Food Fair</option>
+    </select>
+
+    <br><br>
+
+    <textarea placeholder="Message"></textarea>
+
+    <br><br>
+
+    <input type="submit" value="Register">
+
+    <br><br>
+
+    <output name="confirmation"></output>
+
+</form>
+
+</body>
+</html>

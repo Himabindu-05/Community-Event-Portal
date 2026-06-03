@@ -1,0 +1,55 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+}
+h1{
+    text-align: center;
+    color: #003366;
+}
+h2{
+    color: #0066cc;
+}
+form{
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    width: 350px;
+}
+input,
+select,
+button,
+textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+
+}
+button{
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #004c99;
+}
+#eventContainer{
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    background-color: white;
+}
+.eventCard{
+    border: 1px solid #999999;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #f9f9f9;
+}
+@media screen and (max-width: 768px){
+    form{
+        width: 100%;
+    }
+
+}

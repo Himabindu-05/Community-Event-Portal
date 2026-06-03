@@ -1,0 +1,312 @@
+/* ===================================
+   Universal Selector
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===================================
+   Body Styles
+=================================== */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background-image:url("images/background.jpg");
+
+    background-color:rgba(240,240,240,1);
+
+    color:#333333;
+
+    padding:20px;
+
+}
+
+/* ===================================
+   Header Styles
+=================================== */
+
+#mainHeader{
+
+    background:#003366;
+
+    color:white;
+
+    padding:20px;
+
+    text-align:center;
+
+}
+
+/* ===================================
+   Navigation Styles
+=================================== */
+
+.navMenu{
+
+    list-style-type:none;
+
+    margin-top:15px;
+
+}
+
+.navMenu li{
+
+    display:inline-block;
+
+    margin:10px;
+
+    padding:5px;
+
+}
+
+.navMenu a:link{
+    color:white;
+}
+
+.navMenu a:visited{
+    color:lightgray;
+}
+
+.navMenu a:hover{
+    color:yellow;
+}
+
+.navMenu a:active{
+    color:red;
+}
+
+/* ===================================
+   Section Header Gradient
+=================================== */
+
+.sectionTitle{
+
+    background:linear-gradient(to right,#0066cc,#00cc99);
+
+    color:white;
+
+    padding:15px;
+
+    margin-top:20px;
+
+}
+
+/* ===================================
+   Element Selector
+=================================== */
+
+h2{
+
+    font-size:28px;
+
+    text-transform:uppercase;
+
+}
+
+/* ===================================
+   Grouping Selector
+=================================== */
+
+h3,p{
+
+    margin-top:10px;
+
+}
+
+/* ===================================
+   Event Card Styles
+=================================== */
+
+.eventCard{
+
+    border:2px solid #cccccc;
+
+    padding:20px;
+
+    margin:20px 0;
+
+    background:white;
+
+}
+
+/* ===================================
+   Typography
+=================================== */
+
+.eventCard p{
+
+    font-size:16px;
+
+    line-height:1.8;
+
+    letter-spacing:1px;
+
+    text-align:justify;
+
+}
+
+/* ===================================
+   Gallery Images
+=================================== */
+
+.galleryImage{
+
+    width:250px;
+
+    margin:10px;
+
+}
+
+/* ===================================
+   Table Styles
+=================================== */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+
+}
+
+th,td{
+
+    border:1px solid black;
+
+    padding:12px;
+
+    text-align:center;
+
+}
+
+th{
+
+    background:#0066cc;
+
+    color:white;
+
+}
+
+tr:nth-child(even){
+
+    background:#f2f2f2;
+
+}
+
+/* ===================================
+   Form Styles
+=================================== */
+
+input,
+textarea{
+
+    width:60%;
+
+    padding:10px;
+
+    border:1px solid gray;
+
+}
+
+input:focus,
+textarea:focus{
+
+    outline:3px solid orange;
+
+}
+
+/* ===================================
+   Multi Column Layout
+=================================== */
+
+.newsColumn{
+
+    column-count:2;
+
+    column-gap:30px;
+
+    column-rule:1px solid gray;
+
+    margin-top:20px;
+
+}
+
+/* ===================================
+   Visibility Demo
+=================================== */
+
+.hiddenBox{
+
+    visibility:hidden;
+
+}
+
+.noneBox{
+
+    display:none;
+
+}
+
+/* ===================================
+   Footer Styles
+=================================== */
+
+footer{
+
+    margin-top:30px;
+
+    text-align:center;
+
+    background:#003366;
+
+    color:white;
+
+    padding:15px;
+
+}
+
+/* ===================================
+   Responsive Design
+=================================== */
+
+@media screen and (max-width:768px){
+
+    .navMenu li{
+
+        display:block;
+
+    }
+
+    .galleryImage{
+
+        width:90%;
+
+    }
+
+    h1{
+
+        font-size:24px;
+
+    }
+
+    h2{
+
+        font-size:20px;
+
+    }
+
+    input,
+    textarea{
+
+        width:90%;
+
+    }
+
+}

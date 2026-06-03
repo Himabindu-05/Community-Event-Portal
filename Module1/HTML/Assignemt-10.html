@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Debugging Demo</title>
+</head>
+
+<body>
+
+<h2>Chrome DevTools Practice</h2>
+
+<p id="demo">Inspect this text using DevTools.</p>
+
+<button onclick="showMessage()">
+Click Here
+</button>
+
+<script>
+
+let visitors = 50;
+
+function showMessage(){
+
+console.log("Button Clicked");
+
+debugger;
+
+console.log("Visitors:", visitors);
+
+document.getElementById("demo").innerHTML =
+"Debugging Successful";
+
+}
+
+</script>
+
+</body>
+</html>

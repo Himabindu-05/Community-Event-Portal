@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Geolocation</title>
+
+<script>
+
+function findLocation(){
+
+navigator.geolocation.getCurrentPosition(
+function(position){
+
+document.getElementById("location").innerHTML=
+"Latitude: "+position.coords.latitude+
+"<br>Longitude: "+position.coords.longitude;
+
+},
+
+function(error){
+document.getElementById("location").innerHTML=
+"Location access denied or timed out.";
+},
+
+{
+enableHighAccuracy:true,
+timeout:5000
+}
+
+);
+
+}
+
+</script>
+
+</head>
+<body>
+
+<h2>Nearest Event Finder</h2>
+
+<button onclick="findLocation()">
+Find Nearby Events
+</button>
+
+<p id="location"></p>
+
+</body>
+</html>

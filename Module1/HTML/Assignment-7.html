@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Event Video</title>
+
+<script>
+
+function readyVideo(){
+    document.getElementById("msg").innerHTML =
+    "Video ready to play";
+}
+
+window.onbeforeunload=function(){
+    return "Form page is not completed.";
+}
+
+</script>
+
+</head>
+<body>
+
+<h2>Community Event Promo</h2>
+
+<video width="400" controls oncanplay="readyVideo()">
+    <source src="promo.mp4" type="video/mp4">
+</video>
+
+<p id="msg"></p>
+
+</body>
+</html>
